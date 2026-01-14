@@ -1,4 +1,4 @@
-# Built-an-AI-assisted-governed-ML-environment-platform-that-eliminated-dependency-drift.
+# An-AI-assisted-governed-ML-environment-platform-that-eliminated-dependency-drift.
 
 
 # CASE STUDY: Anaconda-AI–Style Environment Authority for Data / ML Platforms (STAR)
